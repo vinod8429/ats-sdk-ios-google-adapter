@@ -20,7 +20,7 @@ let package = Package(name: "LRAtsMediationAdapter",
                       ],
                       targets: [
                           .binaryTarget(name: "LRAtsSDK", url: "https://ats-sdk-ios-prod.launch.liveramp.com/3.2.2/LRAtsSDK.zip", checksum: "83ea698c33105b44339a3e96fd006de240747a9865622483c2ec78acce88ba0a"),
-                          .binaryTarget(name: "LRAtsSDKMediationAdapter", url: "https://ats-sdk-ios-prod.launch.liveramp.com/3.2.2/LRAtsSDKMediationAdapter.zip", checksum: "c1f85b5084a2ed4ed84d9d38f0fe541635f08c6f33e1118871b6b2763f8825a1"),
+                          .binaryTarget(name: "LRAtsSDKMediationAdapter", url: "https://ats-sdk-ios-prod.launch.liveramp.com/3.2.2/LRAtsSDKMediationAdapter.zip", checksum: "f49926b9c1827b2914e6a97c372930c1301c937680102d2292308beec5a67154"),
                           .target(name: "LRAtsMediationAdapterWrapper",
                                   dependencies: [
                                       "LRAtsSDK",
